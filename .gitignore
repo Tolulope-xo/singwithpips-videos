@@ -1,3 +1,4 @@
 pip/build/
 pip/voice/
 pip/__pycache__/
+pip/build*/
