@@ -1,6 +1,12 @@
 # Sing with Pip — trend notes
 Running research for the twice-daily Pip run. Keep under ~60 lines; drop notes older than ~3 weeks.
 
+## 2026-12-24 (evening run)
+- Searches (trending toddler Shorts/TikTok Dec 2026; New Year countdown preschool 2027; Jan 2027 special days; dinosaur egg songs): still no dated viral toddler format. Dino songs + egg-hatching surprises are evergreen (no 2026 view figures found). NEXT 2 WEEKS: Christmas 25 Dec, Boxing Day/Kwanzaa 26 Dec, "Noon Year's Eve" 31 Dec, New Year 1 Jan, back to school early Jan (January = healthy habits).
+- Rotation said COUNTING -> made #77 "Dino Eggs! Count with Pip!" (1-10, first dinosaur video). Popcorn idea rejected: choking hazard under 4, avoid as a topic. No birthday promo (next due #79). Next: ROUTINE, SING-ALONG, then New Year countdown ~29-31 Dec.
+- Speko #77: ONE full-script take (84.3 s); "peek a boo" = 3 tokens (merge), "round/Seven" + "Five/can" boundaries from RMS; max atempo 1.15; credit $2.87 after. Kit (#77): draw_dino(n 1-10, k, flap, spikes, sx=cos spin), long_img(neck), egg_img(n, crack 0-3, face, part), hatch(wob=, duck=), lid, shards, num_pop, shake(times), nest_front, add_line(span=2) for long lines, pip pose="none" = no flippers (draw own arms).
+- Avoid for ~2 weeks (add): dinosaurs / eggs hatching / nest / volcano canyon / palm lagoon / glowing mushrooms / rainbow meadow (#77).
+
 ## 2026-12-24 (morning run)
 - Searches (viral toddler Shorts/TikTok Dec 2026; New Year countdown kids 2027; most-viewed kids songs this week): still no dated viral toddler format; AIR guide (Nov 2026): viral kids videos rely on repeatable formats (rhymes, simple animation, toy PRETEND PLAY). New Year ideas: hourly balloon pop, countdown bags, bubble party. NEXT 2 WEEKS: Christmas 25 Dec, Boxing Day/Kwanzaa 26 Dec, "Noon Year's Eve" 31 Dec, back to school early Jan.
 - Rotation said GUESS -> made #76 "Guess My Job! Dress Up with Pip!" (firefighter, builder, baker, pilot; pretend play / community helpers). Birthday promo used (#76) -> next due #79. Next: COUNTING (Christmas Day evening?), ROUTINE, then New Year countdown ~29-31 Dec.
@@ -13,13 +19,8 @@ Running research for the twice-daily Pip run. Keep under ~60 lines; drop notes o
 - Speko #75: ONE full-script take (72.84 s); 111 tokens matched first time ("round" heard as "around"); "way/Are" boundary moved from RMS; max atempo 1.08; credit $2.94 after. Kit (#75): bun_spr/draw_bun (moods happy/sad/shut, folding ears droop=0-1), den_img/draw_den (striped sheet: q 0 standing..1 fallen, wob, lit, bulbs, pal), room(th) attic + round window, rain, dust, cushion, heart_img(crack, plaster), speech() word-by-word bubble, tear_drop, inside_bg, pip expr sad/worry (inner brows up). pip_sprite k must be integer or 1.5 (1.75 / 1.4 crop the feet) -> draw at 2.0 and resize.
 - Avoid for ~2 weeks (add): attic room + round window / striped blanket den / cushions / cracked heart + plaster / stitched badge strip (#75).
 
-## 2026-12-23 (morning run)
-- Searches (trending toddler songs Shorts Dec 2026; toddler TikTok Christmas week 2026; New Year countdown preschool 2027; Boxing Day thank-you notes): still no dated viral toddler format (12/20/26 toy round-up: squishy toys; AIR guide Nov 2026: big kids' channels earn ~41% from 21+ Shorts a month). NEXT 2 WEEKS: Christmas Eve 24 Dec, Christmas 25 Dec, Boxing Day/Kwanzaa 26 Dec (thank-you cards craft, #35 was a card so do it differently), "Noon Year's Eve" 31 Dec (balloon-pop countdown, noisemakers), back to school early Jan.
-- Rotation said SING-ALONG -> made #74 "Over, Under! Fly with Pip!" (position words over/under/through/around in a magic winged sleigh, action song). No birthday promo (next due #76). Next: STORY-SONG or GUESS (Christmas Eve/Day, Boxing Day thank-yous), then New Year countdown ~29-31 Dec.
-- Speko #74: ONE full-script take (80.78 s); "gold and" heard as "golden" (split by hand), "tight/Through" boundary from RMS; 72 BPM; max atempo 1.30 ("Through the snowflakes, one, two, three"); credit $2.97 after. Kit (#74): draw_sleigh(k, ang, flip, duck, arms, pip offset), wing_img, trail, tile()/scroll_paste parallax (2 phases), house/pine/bridge/lantern/branch imgs, hoop(kind, part) near/far halves, ring_cloud tunnel, orbit() depth-sorted circling, moon_img(face), bell_img, arrow_path, draw_strip WHERE IS PIP?.
+## Avoid lists kept from 21-23 Dec runs
 - Avoid for ~2 weeks (add): flying sleigh / big moon / village rooftops / stone bridge / paper lanterns / cloud tunnel + hoops / big gold bells / position words (#74).
-
-## Avoid lists kept from 21-22 Dec runs
 - Avoid for ~2 weeks (add): crocodile / teeth + toothbrush / tiled bathrooms / sugar bugs / swirly lolly / morning-night split screen (#73).
 - Avoid for ~2 weeks (add): reindeer / carrots / take-away strip / snowy hill skies + aurora + birch cabin (#72).
 - Avoid for ~2 weeks (add): wrapped present shaking / lid pop / maracas / rubber duck / beach ball bounce / toy train / picture-choice cards / garland wall (#71).
