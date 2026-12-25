@@ -1,6 +1,12 @@
 # Sing with Pip — trend notes
 Running research for the twice-daily Pip run. Keep under ~60 lines; drop notes older than ~3 weeks.
 
+## 2026-12-25 (evening run)
+- Searches (viral toddler TikTok/Shorts Dec 2026; preschool themes 26 Dec-8 Jan; most-viewed kids videos this week; months of the year songs): still no dated viral toddler format. All-time leaders are still sing-alongs (one 2016 kids' song ~17.7 bn views on 19 Dec 2026). Newest weekly channel chart found is Oct 2026: a nursery-rhyme channel at #11 with ~675 M views/week. Months-of-the-year songs are a classroom staple (several big learning channels have one) and fit New Year. January preschool themes: snow, penguins, hibernation, winter clothes, opposites, day/night. NEXT 2 WEEKS: Boxing Day/Kwanzaa 26 Dec, "Noon Year's Eve" 31 Dec, New Year 1 Jan, back to school early Jan.
+- Rotation said SING-ALONG -> made #79 "Twelve Months! Sing with Pip!". Birthday promo used (#79) -> next due #82. Next: STORY-SONG, GUESS or COUNTING, then New Year countdown ~29-31 Dec. Still unused: days of the week, alphabet, day/night.
+- Speko #79: ONE take (82.4 s), all tokens matched first time ("12" = Twelve); "nice and big / In" boundaries moved from RMS; max atempo 1.15; credit $2.80 after. Kit (#79): planet(rot, cx, cy, R, mini=) turning world with 12 month patches, on_planet(deg), PROPS/MINI per month, sky(m) 12 skies, view(t) close view, gy(x) ground height, page_img(m) calendar pages, fireworks(), sprites snowman/heart_tree/kite/umbrella/flower/stand/glass(lv)/palm/spade/castle/school/leaf/soup/gift. If the planet centre is on screen, all wedges must be drawn (cy > 2150 test).
+- Avoid for ~2 weeks (add): turning planet / calendar pages / kites / lemonade stand / sandcastle / leaf pile / fireworks finale (#79; keep any New Year countdown clearly different).
+
 ## 2026-12-25 (morning run)
 - Searches (viral toddler Shorts/TikTok Dec 2026; New Year's Eve toddlers; most-viewed kids songs Dec 2026): still no dated viral toddler format; replayable rhymes, simple animation, pretend play and lessons in a story do best (AIR guide). All-time charts still classic sing-alongs. New Year for toddlers: NOON countdown, balloon pop each hour, bubble/dance party, hats. NEXT 2 WEEKS: Boxing Day/Kwanzaa 26 Dec, "Noon Year's Eve" 31 Dec, New Year 1 Jan, back to school early Jan.
 - Rotation said ROUTINE -> made #78 "Haircut Day! Snip, Snip with Pip!" (first haircut song; before New Year / back to school). No birthday promo (due #79). Next: SING-ALONG, STORY-SONG, then New Year countdown ~29-31 Dec.
@@ -19,13 +25,9 @@ Running research for the twice-daily Pip run. Keep under ~60 lines; drop notes o
 - Speko #76: ONE full-script take (97.56 s, long pauses); all tokens matched first time ("browned" heard as "brown", ran into "Who": boundary 53.9 s from RMS); max atempo 1.15; credit $2.90 after. Kit (#76): job_sprite(job, sil=0-3) / draw_job = unchanged Pip + outfit_img + hat_layer (fire/build/bake/pilot; sil = purple mystery shape), hat_img, tip(flip) flipper tip, engine_img, flame(k), water arc, brick, crane, cone, oven + loaf(b10), pin_img + dough, draw_plane, sky_clouds, rays/ask_bg, cover() bricks/puffs fly-away, HAT RAIL strip.
 - Avoid for ~2 weeks (add): job outfits / fire engine / crane + brick wall / bakery + oven / silver plane / mystery silhouette + question marks (#76).
 
-## 2026-12-23 (evening run)
-- Searches (viral toddler Shorts/TikTok Dec 2026; New Year countdown preschool 2027; most-watched kids songs Dec 2026): still no dated viral toddler format (results mostly 2017-25); all-time kids' charts are still sing-alongs. New Year ideas for toddlers: balloon-pop countdown, star hunt with numbers 1-5, party hats. NEXT 2 WEEKS: Christmas 25 Dec, Boxing Day/Kwanzaa 26 Dec, "Noon Year's Eve" 31 Dec, back to school early Jan.
-- Rotation said STORY-SONG -> made #75 "Oops! Say Sorry with Pip!" (own mistakes, say sorry, ask, fix it; evergreen, fits full-house holiday week). No birthday promo (next due #76). Next: GUESS or COUNTING (Christmas Day), then New Year countdown ~29-31 Dec.
-- Speko #75: ONE full-script take (72.84 s); 111 tokens matched first time ("round" heard as "around"); "way/Are" boundary moved from RMS; max atempo 1.08; credit $2.94 after. Kit (#75): bun_spr/draw_bun (moods happy/sad/shut, folding ears droop=0-1), den_img/draw_den (striped sheet: q 0 standing..1 fallen, wob, lit, bulbs, pal), room(th) attic + round window, rain, dust, cushion, heart_img(crack, plaster), speech() word-by-word bubble, tear_drop, inside_bg, pip expr sad/worry (inner brows up). pip_sprite k must be integer or 1.5 (1.75 / 1.4 crop the feet) -> draw at 2.0 and resize.
-- Avoid for ~2 weeks (add): attic room + round window / striped blanket den / cushions / cracked heart + plaster / stitched badge strip (#75).
-
 ## Avoid lists kept from 21-23 Dec runs
+- Avoid for ~2 weeks (add): attic room + round window / striped blanket den / cushions / cracked heart + plaster / stitched badge strip (#75).
+- pip_sprite k must be an integer or 1.5 (others crop the feet): draw at 2.0 and resize.
 - Avoid for ~2 weeks (add): flying sleigh / big moon / village rooftops / stone bridge / paper lanterns / cloud tunnel + hoops / big gold bells / position words (#74).
 - Avoid for ~2 weeks (add): crocodile / teeth + toothbrush / tiled bathrooms / sugar bugs / swirly lolly / morning-night split screen (#73).
 - Avoid for ~2 weeks (add): reindeer / carrots / take-away strip / snowy hill skies + aurora + birch cabin (#72).
