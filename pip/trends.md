@@ -1,6 +1,12 @@
 # Sing with Pip — trend notes
 Running research for the twice-daily Pip run. Keep under ~60 lines; drop notes older than ~3 weeks.
 
+## 2026-12-27 (evening run)
+- Searches (viral toddler Shorts Dec 2026; New Year countdown for toddlers; January 2027 preschool themes): still no dated toddler Shorts chart (one 2016 kids' song ~17.7 bn views on 19 Dec 2026). New Year for toddlers: BALLOON-POP COUNTDOWN (10-12 balloons with a surprise inside) is the most repeated idea, plus "Noon Year's Eve" and paper-plate clocks. NEXT 2 WEEKS: Noon Year's Eve 31 Dec, New Year's Day Fri 1 Jan, National Bird Day 5 Jan, back to school early Jan. Later: Preschool Fitness Day + Puzzle Day 29 Jan.
+- Rotation said COUNTING -> made #83 "New Year Countdown! Pop with Pip!" (10 to 1). No birthday promo (next due #85). Next: ROUTINE, STORY-SONG, GUESS. Still unused: days of the week, alphabet, day/night.
+- Speko #83: ONE take (75.0 s), all tokens matched; max atempo 1.13; credit $2.67 after. The audio is saved as a separate mcp-Speko-blob-*.wav in tool-results. Kit (#83): bal(col, r, clear, tag) numbered / see-through balloons, shards(), string(), item(kind, fr, size) party things, hat_on() + pip()/bun()/chk() with party hats, strip() clock + balloons left, rain(), 4 backdrops (garden, rooftop, orangery, town square).
+- Avoid for ~2 weeks (add): balloons popping / party hats / clock to twelve / garden fence / rooftop skyline / orangery / town square + clock tower / balloon rain (#83).
+
 ## 2026-12-27 (morning run)
 - Searches (viral toddler Shorts/TikTok Dec 2026; January/New Year preschool themes; YouTube Kids formats this week): still no dated toddler chart. An undated one-week Shorts tally (dev.to, scrollsonar) says 7 of 25 top Shorts star a baby or toddler and the biggest is a face REACTION clip (~36.9 M). Fits our 24 Dec data point (funny-faces kids Short, 43.5 M). New Year for toddlers: countdown bags, star hunt 1-5, paper-plate clock. NEXT 2 WEEKS: "Noon Year's Eve" 31 Dec, New Year 1 Jan, National Bird Day 5 Jan, back to school early Jan.
 - Rotation said SING-ALONG -> made #82 "Funny Faces! Copy Pip!" (copy-me face game in a photo booth). Birthday promo used (#82) -> next due #85. Next: COUNTING (New Year countdown 29-31 Dec), ROUTINE, STORY-SONG. Still unused: days of the week, alphabet, day/night.
@@ -58,8 +64,5 @@ Running research for the twice-daily Pip run. Keep under ~60 lines; drop notes o
 - Harmattan morning song for Nigerian parents (lower priority)
 
 - Avoid for ~2 weeks (add): mittens / washing line + pegs / counting in twos / chairs hide-and-seek (#59). Sunset time-lapse sky / torch + light circle + wall shadow silhouettes / bedroom window + moon + curtains + bed blanket / sunrise through curtains / DAY & NIGHT bar (#60).
-- Avoid for ~2 weeks (add): serving hatch + swing doors / kettle / frying pan + pancake flip / blender + smoothie glasses / toaster + toast / chef hat on Bunny / checker lino kitchen (#61).
-- Avoid for ~2 weeks (add): sledding hill / red toboggan / riders piling on / Little Seal / speed lines + snow spray ride (#62).
-- Avoid for ~2 weeks (add): dance stage + red curtains + garland bulbs / stretch-wobble-twinkle-spin moves / jelly on a plate / spinning top / hanging star with face / PIP'S MOVES strip (#63).
 - Avoid for ~2 weeks (add): gingerbread house build / piping bag + icing drips / gumdrops / lollipop row / sugar shaker / heart cookies / craft-table nook (#65).
 - Avoid for ~2 weeks (add): Granny's porch + wreath door swinging open / hat-scarf-boots outfit on Pip / coat hooks + shoe rack + WELCOME mat / jollof pot + table with star cloth / toy basket + tangerine bowl / MANNERS STEPS strip (#64).
